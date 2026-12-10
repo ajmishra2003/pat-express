@@ -22,9 +22,6 @@ import {
   TrendingDown,
   Truck,
   Warehouse,
-  CheckCircle2,
-  Clock3,
-  MapPin,
   Phone,
 } from "lucide-react";
 
@@ -186,101 +183,82 @@ const fadeUp = {
 };
 
 export default function ProjectLogisticsPage() {
-  const [activeFaq, setActiveFaq] = useState(0);
+  // FIX: activeFaq can now accept a number or null.
+  const [activeFaq, setActiveFaq] = useState<number | null>(0);
 
   return (
     <main className="overflow-x-clip bg-white text-black">
-
       {/* HERO SECTION */}
-      {/* HERO SECTION */}
-<section className="relative flex min-h-[570px] items-center overflow-hidden bg-[#05070C]">
+      <section className="relative flex min-h-[570px] items-center overflow-hidden bg-[#05070C]">
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage:
+              "url('https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-8.webp')",
+          }}
+        />
 
-  {/* Background Image */}
-  <div
-    className="absolute inset-0 bg-cover bg-center"
-    style={{
-      backgroundImage:
-        "url('https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-8.webp')",
-    }}
-  />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#05070C] via-[#05070C]/90 to-[#05070C]/40" />
 
-  {/* Dark Overlay */}
-  <div className="absolute inset-0 bg-gradient-to-r from-[#05070C] via-[#05070C]/90 to-[#05070C]/40" />
+        <div className="absolute -right-24 top-0 h-full w-[35%] skew-x-[-15deg] border-l border-[#17B1E7]/20 bg-[#17B1E7]/[0.05]" />
 
-  {/* Blue Decorative Shape */}
-  <div className="absolute -right-24 top-0 h-full w-[35%] skew-x-[-15deg] border-l border-[#17B1E7]/20 bg-[#17B1E7]/[0.05]" />
+        <div className="absolute bottom-0 left-0 h-2 w-40 bg-[#FFD600]" />
 
-  {/* Bottom Yellow Accent */}
-  <div className="absolute bottom-0 left-0 h-2 w-40 bg-[#FFD600]" />
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-28 md:px-10 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7 }}
+            className="max-w-3xl"
+          >
+            <div className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-white/65">
+              <Link href="/" className="transition hover:text-[#17B1E7]">
+                Home
+              </Link>
 
-  {/* Hero Content */}
-  <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-28 md:px-10 lg:px-8">
+              <span className="text-[#FFD600]">/</span>
 
-    <motion.div
-      initial={{ opacity: 0, y: 30 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.7 }}
-      className="max-w-3xl"
-    >
+              <span className="text-[#17B1E7]">
+                Project Logistics Management
+              </span>
+            </div>
 
-      {/* Breadcrumb */}
-      <div className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-white/65">
-        <Link href="/" className="transition hover:text-[#17B1E7]">
-          Home
-        </Link>
+            <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-6xl md:text-6xl lg:text-7xl">
+              Project Logistics
+              <span className="block text-[#17B1E7]">
+                Management Company
+              </span>
+            </h1>
 
-        
+            <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
+              From transportation and warehousing to resource planning and
+              delivery coordination, PAT Express brings your project logistics
+              together with a smarter, more organised approach.
+            </p>
 
-        <span className="text-[#FFD600]">/</span>
+            <div className="mt-10 flex flex-wrap items-center gap-4">
+              <Link
+                href="/contact"
+                className="group inline-flex items-center gap-3 bg-[#FFD600] px-8 py-4 font-bold text-black transition hover:bg-[#17B1E7]"
+              >
+                Discuss Your Project
+                <ArrowUpRight
+                  size={19}
+                  className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
+                />
+              </Link>
 
-        <span className="text-[#17B1E7]">
-          Project Logistics Management
-        </span>
-      </div>
-
-      {/* Heading */}
-      <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-6xl md:text-6xl lg:text-7xl">
-        Project Logistics
-        <span className="block text-[#17B1E7]">
-          Management Company
-        </span>
-      </h1>
-
-      {/* Description */}
-      <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
-        From transportation and warehousing to resource planning and
-        delivery coordination, PAT Express brings your project logistics
-        together with a smarter, more organised approach.
-      </p>
-
-      {/* Buttons */}
-      <div className="mt-10 flex flex-wrap items-center gap-4">
-
-        <Link
-          href="/contact"
-          className="group inline-flex items-center gap-3 bg-[#FFD600] px-8 py-4 font-bold text-black transition hover:bg-[#17B1E7]"
-        >
-          Discuss Your Project
-
-          <ArrowUpRight
-            size={19}
-            className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
-          />
-        </Link>
-
-        <a
-          href="tel:1300492798"
-          className="inline-flex items-center gap-3 border border-white/40 px-8 py-4 font-semibold text-white transition hover:border-[#17B1E7] hover:bg-[#17B1E7]"
-        >
-          <Phone size={18} />
-          1300 492 798
-        </a>
-
-      </div>
-    </motion.div>
-  </div>
-
-</section>
+              <a
+                href="tel:1300492798"
+                className="inline-flex items-center gap-3 border border-white/40 px-8 py-4 font-semibold text-white transition hover:border-[#17B1E7] hover:bg-[#17B1E7]"
+              >
+                <Phone size={18} />
+                1300 492 798
+              </a>
+            </div>
+          </motion.div>
+        </div>
+      </section>
 
       {/* INTRODUCTION */}
       <section className="py-24 lg:py-32">
@@ -305,22 +283,22 @@ export default function ProjectLogisticsPage() {
             </h2>
 
             <p className="mt-7 leading-8 text-gray-600">
-              At PAT Express, we provide project logistics management
-              services in Sydney and Brisbane, designed to help your projects
-              run smoothly from start to finish.
+              At PAT Express, we provide project logistics management services
+              in Sydney and Brisbane, designed to help your projects run
+              smoothly from start to finish.
             </p>
 
             <p className="mt-5 leading-8 text-gray-600">
               We understand that project logistics requires precise
-              coordination, timely execution and control over every moving
-              part. Our team coordinates transportation, warehousing and
-              resource planning around your project requirements.
+              coordination, timely execution and control over every moving part.
+              Our team coordinates transportation, warehousing and resource
+              planning around your project requirements.
             </p>
 
             <p className="mt-5 leading-8 text-gray-600">
               Whether you are managing a large infrastructure project or a
-              time-sensitive delivery, our approach is tailored to help
-              minimise delays, manage costs and improve efficiency.
+              time-sensitive delivery, our approach is tailored to help minimise
+              delays, manage costs and improve efficiency.
             </p>
 
             <div className="mt-9">
@@ -478,9 +456,7 @@ export default function ProjectLogisticsPage() {
 
             <h2 className="max-w-xl text-4xl font-bold leading-[1.12] tracking-tight sm:text-5xl lg:text-[58px]">
               Logistics Built Around
-              <span className="mt-2 block text-[#17B1E7]">
-                Your Project.
-              </span>
+              <span className="mt-2 block text-[#17B1E7]">Your Project.</span>
             </h2>
 
             <p className="mt-7 max-w-lg text-base leading-8 text-white/65">
@@ -630,8 +606,8 @@ export default function ProjectLogisticsPage() {
 
             <p className="mt-6 leading-8 text-gray-600">
               PAT Express provides project logistics management services in
-              Sydney and Brisbane. Our established network also supports
-              local and interstate logistics requirements.
+              Sydney and Brisbane. Our established network also supports local
+              and interstate logistics requirements.
             </p>
 
             <div className="mt-10 grid gap-4 sm:grid-cols-2">
@@ -782,7 +758,6 @@ export default function ProjectLogisticsPage() {
           </div>
         </div>
       </section>
-
     </main>
   );
 }
