@@ -21,6 +21,7 @@ import {
   Minus,
   Boxes,
   FileCheck,
+  Phone,
 } from "lucide-react";
 
 const freightServices = [
@@ -131,74 +132,91 @@ export default function FreightForwardingPage() {
     <main className="overflow-hidden bg-white text-black">
 
       {/* HERO SECTION */}
-      <section className="relative flex min-h-[620px] items-center overflow-hidden bg-black pt-28 sm:min-h-[700px]">
+<section className="relative flex min-h-[570px] items-center overflow-hidden bg-[#05070C]">
 
-        <div className="absolute inset-0">
-          <img
-            src="https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-105.webp"
-            alt="Freight transport truck on the road"
-            className="h-full w-full object-cover opacity-50"
+  {/* Background Image */}
+  <div
+    className="absolute inset-0 bg-cover bg-center"
+    style={{
+      backgroundImage:
+        "url('https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-105.webp')",
+    }}
+  />
+
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-gradient-to-r from-[#05070C] via-[#05070C]/90 to-[#05070C]/40" />
+
+  {/* Blue Decorative Shape */}
+  <div className="absolute -right-24 top-0 h-full w-[35%] skew-x-[-15deg] border-l border-[#17B1E7]/20 bg-[#17B1E7]/[0.05]" />
+
+  {/* Bottom Yellow Accent */}
+  <div className="absolute bottom-0 left-0 h-2 w-40 bg-[#FFD600]" />
+
+  {/* Hero Content */}
+  <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-28 md:px-10 lg:px-8">
+
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.7 }}
+      className="max-w-3xl"
+    >
+
+      {/* Breadcrumb */}
+      <div className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-white/65">
+        <Link href="/" className="transition hover:text-[#17B1E7]">
+          Home
+        </Link>
+
+        <span className="text-[#FFD600]">/</span>
+
+        <span className="text-[#17B1E7]">
+          Freight Forwarding
+        </span>
+      </div>
+
+      {/* Heading */}
+      <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
+        Freight forwarding
+        <span className="block text-[#17B1E7]">
+          that moves business.
+        </span>
+      </h1>
+
+      {/* Description */}
+      <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
+        Reliable freight forwarding services in Sydney and Brisbane,
+        connecting your business to local and international
+        destinations through flexible transport solutions.
+      </p>
+
+      {/* Buttons */}
+      <div className="mt-10 flex flex-wrap items-center gap-4">
+
+        <Link
+          href="/contact"
+          className="group inline-flex items-center gap-3 bg-[#FFD600] px-8 py-4 font-bold text-black transition hover:bg-[#17B1E7]"
+        >
+          Request a Quote
+
+          <ArrowUpRight
+            size={19}
+            className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
           />
+        </Link>
 
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/20" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20" />
-        </div>
+        <a
+          href="tel:1300492798"
+          className="inline-flex items-center gap-3 border border-white/40 px-8 py-4 font-semibold text-white transition hover:border-[#17B1E7] hover:bg-[#17B1E7]"
+        >
+          <Phone size={18} />
+          1300 492 798
+        </a>
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-5 py-24 sm:px-8 lg:px-10">
-
-          <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={fadeUp}
-            transition={{ duration: 0.8 }}
-            className="max-w-4xl"
-          >
-            <div className="mb-7 flex items-center gap-3">
-              <span className="h-[2px] w-10 bg-[#17B1E7]" />
-
-              <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#17B1E7]">
-                PAT Express / Freight Forwarding
-              </span>
-            </div>
-
-            <h1 className="text-5xl font-bold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">
-              Freight forwarding
-              <br />
-              <span className="text-[#17B1E7]">
-                that moves business.
-              </span>
-            </h1>
-
-            <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 sm:text-lg">
-              Reliable freight forwarding services in Sydney and Brisbane,
-              connecting your business to local and international
-              destinations through flexible transport solutions.
-            </p>
-
-            <div className="mt-10 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-3 bg-[#17B1E7] px-7 py-4 text-sm font-bold text-black transition hover:bg-[#FFD600]"
-              >
-                Request a Quote
-                <ArrowUpRight
-                  size={18}
-                  className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
-                />
-              </Link>
-
-              <a
-                href="tel:1300492798"
-                className="inline-flex items-center gap-3 border border-white/40 px-7 py-4 text-sm font-bold text-white transition hover:border-[#FFD600] hover:text-[#FFD600]"
-              >
-                Call 1300 492 798
-              </a>
-            </div>
-          </motion.div>
-        </div>
-
-        <div className="absolute bottom-0 right-0 hidden h-2 w-1/3 bg-[#FFD600] md:block" />
-      </section>
+      </div>
+    </motion.div>
+  </div>
+</section>
 
       {/* INTRODUCTION SECTION */}
       <section className="px-5 py-24 sm:px-8 lg:px-10 lg:py-32">

@@ -22,6 +22,10 @@ import {
   TrendingDown,
   Truck,
   Warehouse,
+  CheckCircle2,
+  Clock3,
+  MapPin,
+  Phone,
 } from "lucide-react";
 
 const benefits = [
@@ -182,75 +186,101 @@ const fadeUp = {
 };
 
 export default function ProjectLogisticsPage() {
-  const [activeFaq, setActiveFaq] = useState<number | null>(0);
+  const [activeFaq, setActiveFaq] = useState(0);
 
   return (
     <main className="overflow-x-clip bg-white text-black">
 
       {/* HERO SECTION */}
-      <section className="relative flex min-h-[650px] items-center overflow-hidden bg-[#080D14] pt-28">
-        <div className="absolute inset-0">
-          <img
-            src="https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-8.webp"
-            alt="Container transport and project logistics operations"
-            className="h-full w-full object-cover object-center opacity-40"
+      {/* HERO SECTION */}
+<section className="relative flex min-h-[570px] items-center overflow-hidden bg-[#05070C]">
+
+  {/* Background Image */}
+  <div
+    className="absolute inset-0 bg-cover bg-center"
+    style={{
+      backgroundImage:
+        "url('https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-8.webp')",
+    }}
+  />
+
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-gradient-to-r from-[#05070C] via-[#05070C]/90 to-[#05070C]/40" />
+
+  {/* Blue Decorative Shape */}
+  <div className="absolute -right-24 top-0 h-full w-[35%] skew-x-[-15deg] border-l border-[#17B1E7]/20 bg-[#17B1E7]/[0.05]" />
+
+  {/* Bottom Yellow Accent */}
+  <div className="absolute bottom-0 left-0 h-2 w-40 bg-[#FFD600]" />
+
+  {/* Hero Content */}
+  <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-28 md:px-10 lg:px-8">
+
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.7 }}
+      className="max-w-3xl"
+    >
+
+      {/* Breadcrumb */}
+      <div className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-white/65">
+        <Link href="/" className="transition hover:text-[#17B1E7]">
+          Home
+        </Link>
+
+        
+
+        <span className="text-[#FFD600]">/</span>
+
+        <span className="text-[#17B1E7]">
+          Project Logistics Management
+        </span>
+      </div>
+
+      {/* Heading */}
+      <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-6xl md:text-6xl lg:text-7xl">
+        Project Logistics
+        <span className="block text-[#17B1E7]">
+          Management Company
+        </span>
+      </h1>
+
+      {/* Description */}
+      <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
+        From transportation and warehousing to resource planning and
+        delivery coordination, PAT Express brings your project logistics
+        together with a smarter, more organised approach.
+      </p>
+
+      {/* Buttons */}
+      <div className="mt-10 flex flex-wrap items-center gap-4">
+
+        <Link
+          href="/contact"
+          className="group inline-flex items-center gap-3 bg-[#FFD600] px-8 py-4 font-bold text-black transition hover:bg-[#17B1E7]"
+        >
+          Discuss Your Project
+
+          <ArrowUpRight
+            size={19}
+            className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/30" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-        </div>
+        </Link>
 
-        <div className="relative mx-auto w-full max-w-7xl px-6 py-24 lg:px-10">
-          <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={fadeUp}
-            transition={{ duration: 0.7 }}
-            className="max-w-3xl"
-          >
-            <div className="mb-7 flex items-center gap-3">
-              <span className="h-[2px] w-12 bg-[#FFD600]" />
-              <span className="text-sm font-bold uppercase tracking-[0.22em] text-[#17B1E7]">
-                Project Logistics Management
-              </span>
-            </div>
+        <a
+          href="tel:1300492798"
+          className="inline-flex items-center gap-3 border border-white/40 px-8 py-4 font-semibold text-white transition hover:border-[#17B1E7] hover:bg-[#17B1E7]"
+        >
+          <Phone size={18} />
+          1300 492 798
+        </a>
 
-            <h1 className="text-5xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">
-              Complex projects.
-              <br />
-              <span className="text-[#17B1E7]">Smarter logistics.</span>
-            </h1>
+      </div>
+    </motion.div>
+  </div>
 
-            <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 sm:text-lg">
-              From transportation and warehousing to resource planning and
-              delivery coordination, PAT Express helps bring your project
-              logistics together.
-            </p>
-
-            <div className="mt-10 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-3 bg-[#FFD600] px-7 py-4 text-sm font-bold text-black transition hover:bg-white"
-              >
-                Discuss Your Project
-                <ArrowUpRight
-                  size={18}
-                  className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
-                />
-              </Link>
-
-              <a
-                href="tel:1300492798"
-                className="inline-flex items-center gap-3 border border-white/40 px-7 py-4 text-sm font-bold text-white transition hover:border-[#17B1E7] hover:bg-[#17B1E7]"
-              >
-                Call 1300 492 798
-                <ArrowRight size={18} />
-              </a>
-            </div>
-          </motion.div>
-        </div>
-
-        <div className="absolute bottom-0 right-0 hidden h-2 w-1/3 bg-[#FFD600] lg:block" />
-      </section>
+</section>
 
       {/* INTRODUCTION */}
       <section className="py-24 lg:py-32">
@@ -401,148 +431,129 @@ export default function ProjectLogisticsPage() {
         </div>
       </section>
 
-      
-{/* WHY CHOOSE US */}
-<section className="relative isolate overflow-clip bg-[#080D14] py-24 text-white lg:py-32">
+      {/* WHY CHOOSE US */}
+      <section className="relative isolate overflow-clip bg-[#080D14] py-24 text-white lg:py-32">
+        <div className="pointer-events-none absolute inset-0 -z-10">
+          <div className="absolute -left-40 top-20 h-[420px] w-[420px] rounded-full bg-[#17B1E7]/10 blur-[120px]" />
+          <div className="absolute -right-40 bottom-0 h-[500px] w-[500px] rounded-full bg-[#17B1E7]/10 blur-[140px]" />
 
-  {/* Background enhancements */}
-  <div className="pointer-events-none absolute inset-0 -z-10">
+          <div
+            className="absolute inset-0 opacity-[0.045]"
+            style={{
+              backgroundImage:
+                "linear-gradient(rgba(255,255,255,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.3) 1px, transparent 1px)",
+              backgroundSize: "65px 65px",
+            }}
+          />
 
-    {/* Soft blue lighting */}
-    <div className="absolute -left-40 top-20 h-[420px] w-[420px] rounded-full bg-[#17B1E7]/10 blur-[120px]" />
-    <div className="absolute -right-40 bottom-0 h-[500px] w-[500px] rounded-full bg-[#17B1E7]/10 blur-[140px]" />
+          <svg
+            className="absolute right-0 top-0 h-full w-[55%] opacity-[0.12]"
+            viewBox="0 0 700 900"
+            fill="none"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            <path
+              d="M650 -50 V160 C650 220 590 250 530 250 H420 C350 250 330 290 330 350 V470 C330 530 280 560 220 560 H120 C60 560 30 600 30 660 V950"
+              stroke="#17B1E7"
+              strokeWidth="2"
+              strokeDasharray="8 12"
+            />
+            <circle cx="650" cy="160" r="8" fill="#FFD600" />
+            <circle cx="330" cy="470" r="8" fill="#17B1E7" />
+            <circle cx="30" cy="660" r="8" fill="#FFD600" />
+          </svg>
 
-    {/* Subtle grid */}
-    <div
-      className="absolute inset-0 opacity-[0.045]"
-      style={{
-        backgroundImage:
-          "linear-gradient(rgba(255,255,255,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.3) 1px, transparent 1px)",
-        backgroundSize: "65px 65px",
-      }}
-    />
-
-    {/* Decorative logistics route */}
-    <svg
-      className="absolute right-0 top-0 h-full w-[55%] opacity-[0.12]"
-      viewBox="0 0 700 900"
-      fill="none"
-      preserveAspectRatio="xMidYMid slice"
-    >
-      <path
-        d="M650 -50 V160 C650 220 590 250 530 250 H420 C350 250 330 290 330 350 V470 C330 530 280 560 220 560 H120 C60 560 30 600 30 660 V950"
-        stroke="#17B1E7"
-        strokeWidth="2"
-        strokeDasharray="8 12"
-      />
-      <circle cx="650" cy="160" r="8" fill="#FFD600" />
-      <circle cx="330" cy="470" r="8" fill="#17B1E7" />
-      <circle cx="30" cy="660" r="8" fill="#FFD600" />
-    </svg>
-
-    {/* Yellow accent */}
-    <div className="absolute right-[12%] top-24 h-24 w-24 rounded-full border border-[#FFD600]/10" />
-    <div className="absolute bottom-20 left-[8%] h-16 w-16 rounded-full border border-[#17B1E7]/20" />
-
-  </div>
-
-  <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-start gap-14 px-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
-
-    {/* LEFT STICKY CONTENT */}
-    <div className="lg:sticky lg:top-28 lg:self-start">
-
-      <div className="mb-6 flex items-center gap-3">
-        <span className="h-[2px] w-10 bg-[#FFD600]" />
-        <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#17B1E7]">
-          Why Choose PAT Express
-        </span>
-      </div>
-
-      <h2 className="max-w-xl text-4xl font-bold leading-[1.12] tracking-tight sm:text-5xl lg:text-[58px]">
-        Logistics Built Around
-        <span className="mt-2 block text-[#17B1E7]">
-          Your Project.
-        </span>
-      </h2>
-
-      <p className="mt-7 max-w-lg text-base leading-8 text-white/65">
-        Every project comes with unique challenges. We bring together
-        planning, coordination and logistics expertise to keep your
-        operations moving with confidence.
-      </p>
-
-      <Link
-        href="/contact"
-        className="group mt-9 inline-flex items-center gap-3 border border-[#17B1E7]/50 bg-[#17B1E7] px-7 py-4 text-sm font-bold text-black transition-all duration-300 hover:border-[#FFD600] hover:bg-[#FFD600]"
-      >
-        Discuss Your Project
-        <ArrowUpRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
-      </Link>
-
-      <div className="mt-12 flex items-center gap-4 border-t border-white/10 pt-7">
-        <div className="flex h-11 w-11 items-center justify-center border border-[#17B1E7]/30 bg-[#17B1E7]/10">
-          <Truck className="h-5 w-5 text-[#17B1E7]" />
+          <div className="absolute right-[12%] top-24 h-24 w-24 rounded-full border border-[#FFD600]/10" />
+          <div className="absolute bottom-20 left-[8%] h-16 w-16 rounded-full border border-[#17B1E7]/20" />
         </div>
-        <div>
-          <p className="text-sm font-bold tracking-wide text-white">
-            PAT EXPRESS
-          </p>
-          <p className="mt-1 text-xs tracking-wider text-white/40">
-            Logistics. Coordination. Delivery.
-          </p>
-        </div>
-      </div>
 
-    </div>
-
-    {/* RIGHT BENEFIT CARDS */}
-    <div className="space-y-4">
-
-      {benefits.map((item, index) => (
-        <motion.div
-          key={item.title}
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.5, delay: index * 0.04 }}
-          className="group relative overflow-hidden border border-white/[0.09] bg-white/[0.035] p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#17B1E7]/50 hover:bg-white/[0.075] sm:p-7"
-        >
-
-          {/* Hover accent */}
-          <div className="absolute bottom-0 left-0 h-[2px] w-0 bg-[#FFD600] transition-all duration-500 group-hover:w-full" />
-
-          <div className="flex items-start gap-5">
-
-            {/* Icon */}
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center border border-[#17B1E7]/20 bg-[#17B1E7]/10 text-[#17B1E7] transition-all duration-300 group-hover:border-[#FFD600]/40 group-hover:bg-[#FFD600] group-hover:text-black">
-              <item.icon className="h-6 w-6" />
+        <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-start gap-14 px-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+          <div className="lg:sticky lg:top-28 lg:self-start">
+            <div className="mb-6 flex items-center gap-3">
+              <span className="h-[2px] w-10 bg-[#FFD600]" />
+              <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#17B1E7]">
+                Why Choose PAT Express
+              </span>
             </div>
 
-            {/* Content */}
-            <div className="min-w-0 flex-1">
-              <div className="mb-2 flex items-center justify-between gap-4">
-                <h3 className="text-lg font-bold text-white transition-colors duration-300 group-hover:text-[#17B1E7] sm:text-xl">
-                  {item.title}
-                </h3>
+            <h2 className="max-w-xl text-4xl font-bold leading-[1.12] tracking-tight sm:text-5xl lg:text-[58px]">
+              Logistics Built Around
+              <span className="mt-2 block text-[#17B1E7]">
+                Your Project.
+              </span>
+            </h2>
 
-                <span className="text-xs font-semibold tracking-widest text-white/25 transition-colors group-hover:text-[#FFD600]">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
+            <p className="mt-7 max-w-lg text-base leading-8 text-white/65">
+              Every project comes with unique challenges. We bring together
+              planning, coordination and logistics expertise to keep your
+              operations moving with confidence.
+            </p>
+
+            <Link
+              href="/contact"
+              className="group mt-9 inline-flex items-center gap-3 border border-[#17B1E7]/50 bg-[#17B1E7] px-7 py-4 text-sm font-bold text-black transition-all duration-300 hover:border-[#FFD600] hover:bg-[#FFD600]"
+            >
+              Discuss Your Project
+              <ArrowUpRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+            </Link>
+
+            <div className="mt-12 flex items-center gap-4 border-t border-white/10 pt-7">
+              <div className="flex h-11 w-11 items-center justify-center border border-[#17B1E7]/30 bg-[#17B1E7]/10">
+                <Truck className="h-5 w-5 text-[#17B1E7]" />
               </div>
-
-              <p className="text-sm leading-7 text-white/55 transition-colors duration-300 group-hover:text-white/75">
-                {item.description}
-              </p>
+              <div>
+                <p className="text-sm font-bold tracking-wide text-white">
+                  PAT EXPRESS
+                </p>
+                <p className="mt-1 text-xs tracking-wider text-white/40">
+                  Logistics. Coordination. Delivery.
+                </p>
+              </div>
             </div>
-
           </div>
-        </motion.div>
-      ))}
 
-    </div>
-  </div>
-</section>
+          <div className="space-y-4">
+            {benefits.map((item, index) => {
+              const Icon = item.icon;
 
+              return (
+                <motion.div
+                  key={item.title}
+                  initial={{ opacity: 0, y: 25 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.5, delay: index * 0.04 }}
+                  className="group relative overflow-hidden border border-white/[0.09] bg-white/[0.035] p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#17B1E7]/50 hover:bg-white/[0.075] sm:p-7"
+                >
+                  <div className="absolute bottom-0 left-0 h-[2px] w-0 bg-[#FFD600] transition-all duration-500 group-hover:w-full" />
+
+                  <div className="flex items-start gap-5">
+                    <div className="flex h-14 w-14 shrink-0 items-center justify-center border border-[#17B1E7]/20 bg-[#17B1E7]/10 text-[#17B1E7] transition-all duration-300 group-hover:border-[#FFD600]/40 group-hover:bg-[#FFD600] group-hover:text-black">
+                      <Icon className="h-6 w-6" />
+                    </div>
+
+                    <div className="min-w-0 flex-1">
+                      <div className="mb-2 flex items-center justify-between gap-4">
+                        <h3 className="text-lg font-bold text-white transition-colors duration-300 group-hover:text-[#17B1E7] sm:text-xl">
+                          {item.title}
+                        </h3>
+
+                        <span className="text-xs font-semibold tracking-widest text-white/25 transition-colors group-hover:text-[#FFD600]">
+                          {String(index + 1).padStart(2, "0")}
+                        </span>
+                      </div>
+
+                      <p className="text-sm leading-7 text-white/55 transition-colors duration-300 group-hover:text-white/75">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                </motion.div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
 
       {/* OUR PROCESS */}
       <section className="py-24 lg:py-32">

@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -23,6 +22,7 @@ import {
   Minus,
   PackageCheck,
   RefreshCw,
+  Phone,
 } from "lucide-react";
 
 const services = [
@@ -168,72 +168,94 @@ export default function ThirdPartyLogisticsPage() {
 
   return (
     <main className="overflow-hidden bg-white text-[#111827]">
-      {/* HERO */}
-      <section className="relative flex min-h-[650px] items-center bg-[#080D14] text-white">
-        <div className="absolute inset-0">
-          <img
-            src="https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-7.webp"
-            alt="PAT Express warehouse and logistics operations"
-            className="h-full w-full object-cover opacity-45"
+      {/* HERO SECTION */}
+     {/* HERO SECTION */}
+<section className="relative flex min-h-[570px] items-center overflow-hidden bg-[#05070C]">
+
+  {/* Background Image */}
+  <div
+    className="absolute inset-0 bg-cover bg-center"
+    style={{
+      backgroundImage:
+        "url('https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-7.webp')",
+    }}
+  />
+
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-gradient-to-r from-[#05070C] via-[#05070C]/90 to-[#05070C]/40" />
+
+  {/* Blue Decorative Shape */}
+  <div className="absolute -right-24 top-0 h-full w-[35%] skew-x-[-15deg] border-l border-[#17B1E7]/20 bg-[#17B1E7]/[0.05]" />
+
+  {/* Bottom Yellow Accent */}
+  <div className="absolute bottom-0 left-0 h-2 w-40 bg-[#FFD600]" />
+
+  {/* Hero Content */}
+  <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-28 md:px-10 lg:px-8">
+
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.7 }}
+      className="max-w-3xl"
+    >
+
+      {/* Breadcrumb */}
+      <div className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-white/65">
+        <Link href="/" className="transition hover:text-[#17B1E7]">
+          Home
+        </Link>
+
+        <span className="text-[#FFD600]">/</span>
+
+        <span className="text-[#17B1E7]">
+          Third-Party Logistics
+        </span>
+      </div>
+
+      {/* Heading */}
+      <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
+        Simplify your
+        <span className="block text-[#17B1E7]">
+          supply chain.
+        </span>
+      </h1>
+
+      {/* Description */}
+      <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
+        Take control of your logistics with flexible 3PL solutions. From
+        warehousing and inventory management to order fulfilment and
+        distribution, PAT Express helps keep your business moving.
+      </p>
+
+      {/* Buttons */}
+      <div className="mt-10 flex flex-wrap items-center gap-4">
+
+        <Link
+          href="/contact"
+          className="group inline-flex items-center gap-3 bg-[#FFD600] px-8 py-4 font-bold text-black transition hover:bg-[#17B1E7]"
+        >
+          Discuss Your Requirements
+
+          <ArrowUpRight
+            size={19}
+            className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#05090F] via-[#07111D]/90 to-[#07111D]/35" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#05090F]/70 via-transparent to-transparent" />
-        </div>
+        </Link>
 
-        <div className="relative mx-auto w-full max-w-7xl px-6 py-28 lg:px-10">
-          <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={fadeUp}
-            transition={{ duration: 0.7 }}
-            className="max-w-3xl"
-          >
-            <div className="mb-7 inline-flex items-center gap-3 border border-white/20 bg-white/10 px-4 py-2 backdrop-blur-sm">
-              <span className="h-2 w-2 bg-[#FFD600]" />
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-white/90">
-                Third-Party Logistics · Sydney & Brisbane
-              </span>
-            </div>
+        <a
+          href="tel:1300492798"
+          className="inline-flex items-center gap-3 border border-white/40 px-8 py-4 font-semibold text-white transition hover:border-[#17B1E7] hover:bg-[#17B1E7]"
+        >
+          <Phone size={18} />
+          1300 492 798
+        </a>
 
-            <h1 className="text-5xl font-bold leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">
-              Simplify your
-              <span className="block text-[#17B1E7]">
-                supply chain.
-              </span>
-            </h1>
+      </div>
+    </motion.div>
+  </div>
 
-            <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 sm:text-lg">
-              Take control of your logistics with flexible 3PL solutions.
-              From warehousing and inventory management to order fulfilment
-              and distribution, PAT Express helps keep your business moving.
-            </p>
-
-            <div className="mt-10 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-3 bg-[#17B1E7] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#079ACF]"
-              >
-                Discuss Your Requirements
-                <ArrowUpRight
-                  size={18}
-                  className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
-                />
-              </Link>
-
-              <a
-                href="tel:1300492798"
-                className="inline-flex items-center gap-3 border border-white/40 px-7 py-4 text-sm font-semibold text-white transition hover:border-[#FFD600] hover:text-[#FFD600]"
-              >
-                Call 1300 492 798
-                <ArrowRight size={17} />
-              </a>
-            </div>
-          </motion.div>
-        </div>
-
-        <div className="absolute bottom-0 right-0 hidden h-2 w-1/3 bg-[#FFD600] lg:block" />
-      </section>
-
+</section>
       {/* INTRODUCTION */}
       <section className="px-6 py-24 lg:px-10 lg:py-32">
         <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
@@ -258,20 +280,20 @@ export default function ThirdPartyLogisticsPage() {
 
             <p className="mt-7 text-base leading-8 text-gray-600">
               At PAT Express, we provide third-party logistics services in
-              Sydney and Brisbane to help businesses manage their supply
-              chain more efficiently.
+              Sydney and Brisbane to help businesses manage their supply chain
+              more efficiently.
             </p>
 
             <p className="mt-5 text-base leading-8 text-gray-600">
-              From secure warehouse facilities to inventory management,
-              order fulfilment and transportation, our flexible 3PL
-              solutions are designed to support your day-to-day operations.
+              From secure warehouse facilities to inventory management, order
+              fulfilment and transportation, our flexible 3PL solutions are
+              designed to support your day-to-day operations.
             </p>
 
             <p className="mt-5 text-base leading-8 text-gray-600">
               Whether you are growing your business or managing established
-              operations, we work with you to coordinate the logistics
-              behind your products.
+              operations, we work with you to coordinate the logistics behind
+              your products.
             </p>
 
             <Link
@@ -399,10 +421,9 @@ export default function ThirdPartyLogisticsPage() {
             </h2>
 
             <p className="mt-7 text-base leading-8 text-white/60">
-              Your logistics partner should make business operations easier.
-              PAT Express brings together practical logistics experience,
-              flexible services and technology to help support your supply
-              chain.
+              Your logistics partner should make business operations easier. PAT
+              Express brings together practical logistics experience, flexible
+              services and technology to help support your supply chain.
             </p>
 
             <Link
@@ -432,9 +453,7 @@ export default function ThirdPartyLogisticsPage() {
                     <Icon size={24} />
                   </div>
 
-                  <h3 className="mt-6 text-xl font-bold">
-                    {benefit.title}
-                  </h3>
+                  <h3 className="mt-6 text-xl font-bold">{benefit.title}</h3>
 
                   <p className="mt-3 text-sm leading-7 text-white/60">
                     {benefit.description}
@@ -462,8 +481,8 @@ export default function ThirdPartyLogisticsPage() {
             </h2>
 
             <p className="mt-5 text-base leading-8 text-gray-600">
-              We take a practical approach to understanding your business
-              and coordinating the logistics services you need.
+              We take a practical approach to understanding your business and
+              coordinating the logistics services you need.
             </p>
           </div>
 
@@ -502,119 +521,115 @@ export default function ThirdPartyLogisticsPage() {
         </div>
       </section>
 
-    
-{/* LOCATION SECTION */}
-<section className="relative overflow-hidden bg-[#080D14] px-6 py-24 text-white lg:px-10 lg:py-32">
-  <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2">
-
-    {/* LEFT CONTENT */}
-    <motion.div
-      initial={{ opacity: 0, x: -25 }}
-      whileInView={{ opacity: 1, x: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.6 }}
-    >
-      <span className="mb-6 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#17B1E7]">
-        <span className="h-[2px] w-8 bg-[#FFD600]" />
-        Our Service Locations
-      </span>
-
-      <h2 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-        Connecting businesses
-        <span className="block text-[#17B1E7]">
-          through smarter logistics.
-        </span>
-      </h2>
-
-      <p className="mt-7 max-w-xl text-base leading-8 text-white/65">
-        PAT Express supports businesses in Sydney and Brisbane with
-        practical third-party logistics solutions. From warehousing
-        and inventory management to order fulfilment and distribution,
-        we help coordinate the movement of your goods.
-      </p>
-
-      {/* LOCATIONS */}
-      <div className="mt-10 grid gap-4 sm:grid-cols-2">
-        <div className="group border border-white/15 bg-white/[0.04] p-6 transition duration-300 hover:border-[#17B1E7] hover:bg-white/[0.07]">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-[0.18em] text-white/45">
-              Location 01
+      {/* LOCATION SECTION */}
+      <section className="relative overflow-hidden bg-[#080D14] px-6 py-24 text-white lg:px-10 lg:py-32">
+        <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2">
+          {/* LEFT CONTENT */}
+          <motion.div
+            initial={{ opacity: 0, x: -25 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <span className="mb-6 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#17B1E7]">
+              <span className="h-[2px] w-8 bg-[#FFD600]" />
+              Our Service Locations
             </span>
-            <Warehouse size={22} className="text-[#17B1E7]" />
-          </div>
 
-          <h3 className="mt-5 text-2xl font-bold">Sydney</h3>
-          <p className="mt-2 text-sm leading-6 text-white/55">
-            Warehousing and logistics support for businesses.
-          </p>
+            <h2 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+              Connecting businesses
+              <span className="block text-[#17B1E7]">
+                through smarter logistics.
+              </span>
+            </h2>
 
-          <div className="mt-5 h-[2px] w-10 bg-[#17B1E7] transition-all duration-300 group-hover:w-full" />
+            <p className="mt-7 max-w-xl text-base leading-8 text-white/65">
+              PAT Express supports businesses in Sydney and Brisbane with
+              practical third-party logistics solutions. From warehousing and
+              inventory management to order fulfilment and distribution, we help
+              coordinate the movement of your goods.
+            </p>
+
+            {/* LOCATIONS */}
+            <div className="mt-10 grid gap-4 sm:grid-cols-2">
+              <div className="group border border-white/15 bg-white/[0.04] p-6 transition duration-300 hover:border-[#17B1E7] hover:bg-white/[0.07]">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-white/45">
+                    Location 01
+                  </span>
+                  <Warehouse size={22} className="text-[#17B1E7]" />
+                </div>
+
+                <h3 className="mt-5 text-2xl font-bold">Sydney</h3>
+                <p className="mt-2 text-sm leading-6 text-white/55">
+                  Warehousing and logistics support for businesses.
+                </p>
+
+                <div className="mt-5 h-[2px] w-10 bg-[#17B1E7] transition-all duration-300 group-hover:w-full" />
+              </div>
+
+              <div className="group border border-white/15 bg-white/[0.04] p-6 transition duration-300 hover:border-[#FFD600] hover:bg-white/[0.07]">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-white/45">
+                    Location 02
+                  </span>
+                  <Globe2 size={22} className="text-[#FFD600]" />
+                </div>
+
+                <h3 className="mt-5 text-2xl font-bold">Brisbane</h3>
+                <p className="mt-2 text-sm leading-6 text-white/55">
+                  Flexible logistics solutions for growing operations.
+                </p>
+
+                <div className="mt-5 h-[2px] w-10 bg-[#FFD600] transition-all duration-300 group-hover:w-full" />
+              </div>
+            </div>
+
+            <Link
+              href="/contact"
+              className="group mt-9 inline-flex items-center gap-3 text-sm font-bold text-white transition hover:text-[#17B1E7]"
+            >
+              Discuss Your Logistics Requirements
+              <ArrowRight
+                size={18}
+                className="transition-transform group-hover:translate-x-2"
+              />
+            </Link>
+          </motion.div>
+
+          {/* RIGHT IMAGE */}
+          <motion.div
+            initial={{ opacity: 0, x: 25 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7 }}
+            className="relative"
+          >
+            <div className="absolute -right-4 -top-4 h-32 w-32 border-r-2 border-t-2 border-[#17B1E7]" />
+
+            <div className="relative overflow-hidden">
+              <img
+                src="https://www.brint.com.au/wp-content/uploads/2024/04/3PL-Warehousing-Featured.jpg"
+                alt="PAT Express logistics operations"
+                className="h-[420px] w-full object-cover sm:h-[540px]"
+              />
+
+              <div className="absolute inset-0 bg-gradient-to-t from-[#080D14]/75 via-transparent to-transparent" />
+
+              <div className="absolute bottom-0 left-0 right-0 p-7 sm:p-9">
+                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#FFD600]">
+                  PAT Express
+                </span>
+                <h3 className="mt-3 max-w-md text-3xl font-bold leading-tight sm:text-4xl">
+                  Logistics that keep your business moving.
+                </h3>
+              </div>
+            </div>
+
+            <div className="absolute -bottom-4 -left-4 h-24 w-24 border-b-2 border-l-2 border-[#FFD600]" />
+          </motion.div>
         </div>
-
-        <div className="group border border-white/15 bg-white/[0.04] p-6 transition duration-300 hover:border-[#FFD600] hover:bg-white/[0.07]">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-[0.18em] text-white/45">
-              Location 02
-            </span>
-            <Globe2 size={22} className="text-[#FFD600]" />
-          </div>
-
-          <h3 className="mt-5 text-2xl font-bold">Brisbane</h3>
-          <p className="mt-2 text-sm leading-6 text-white/55">
-            Flexible logistics solutions for growing operations.
-          </p>
-
-          <div className="mt-5 h-[2px] w-10 bg-[#FFD600] transition-all duration-300 group-hover:w-full" />
-        </div>
-      </div>
-
-      <Link
-        href="/contact"
-        className="group mt-9 inline-flex items-center gap-3 text-sm font-bold text-white transition hover:text-[#17B1E7]"
-      >
-        Discuss Your Logistics Requirements
-        <ArrowRight
-          size={18}
-          className="transition-transform group-hover:translate-x-2"
-        />
-      </Link>
-    </motion.div>
-
-    {/* RIGHT IMAGE */}
-    <motion.div
-      initial={{ opacity: 0, x: 25 }}
-      whileInView={{ opacity: 1, x: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.7 }}
-      className="relative"
-    >
-      <div className="absolute -right-4 -top-4 h-32 w-32 border-r-2 border-t-2 border-[#17B1E7]" />
-
-      <div className="relative overflow-hidden">
-        <img
-          src="https://www.brint.com.au/wp-content/uploads/2024/04/3PL-Warehousing-Featured.jpg"
-          alt="PAT Express logistics operations"
-          className="h-[420px] w-full object-cover sm:h-[540px]"
-        />
-
-        <div className="absolute inset-0 bg-gradient-to-t from-[#080D14]/75 via-transparent to-transparent" />
-
-        <div className="absolute bottom-0 left-0 right-0 p-7 sm:p-9">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#FFD600]">
-            PAT Express
-          </span>
-          <h3 className="mt-3 max-w-md text-3xl font-bold leading-tight sm:text-4xl">
-            Logistics that keep your business moving.
-          </h3>
-        </div>
-      </div>
-
-      <div className="absolute -bottom-4 -left-4 h-24 w-24 border-b-2 border-l-2 border-[#FFD600]" />
-    </motion.div>
-
-  </div>
-</section>
-
+      </section>
 
       {/* FAQ */}
       <section className="px-6 py-24 lg:px-10 lg:py-28">
@@ -627,20 +642,16 @@ export default function ThirdPartyLogisticsPage() {
 
             <h2 className="text-4xl font-bold leading-tight tracking-tight text-[#101827] sm:text-5xl">
               Your questions,
-              <span className="block text-[#17B1E7]">
-                answered.
-              </span>
+              <span className="block text-[#17B1E7]">answered.</span>
             </h2>
 
             <p className="mt-6 text-base leading-8 text-gray-600">
-              Find out more about our third-party logistics services and
-              how PAT Express can support your business.
+              Find out more about our third-party logistics services and how PAT
+              Express can support your business.
             </p>
 
             <div className="mt-9 border-l-4 border-[#FFD600] bg-[#F4F7FA] p-6">
-              <p className="font-bold text-[#101827]">
-                Need more information?
-              </p>
+              <p className="font-bold text-[#101827]">Need more information?</p>
               <p className="mt-2 text-sm leading-6 text-gray-600">
                 Speak with our team about your warehousing and logistics
                 requirements.
@@ -663,9 +674,7 @@ export default function ThirdPartyLogisticsPage() {
                 <div key={faq.question} className="py-6">
                   <button
                     type="button"
-                    onClick={() =>
-                      setActiveFaq(isOpen ? null : index)
-                    }
+                    onClick={() => setActiveFaq(isOpen ? null : index)}
                     className="flex w-full items-center justify-between gap-6 text-left"
                   >
                     <span className="text-base font-bold leading-7 text-[#101827] sm:text-lg">
@@ -704,7 +713,6 @@ export default function ThirdPartyLogisticsPage() {
           </div>
         </div>
       </section>
-
     </main>
   );
 }
