@@ -12,9 +12,6 @@ import {
   Clock,
   MessageSquare,
   Send,
-  CheckCircle2,
-  Truck,
-  Globe2,
   Headphones,
 } from "lucide-react";
 
@@ -120,13 +117,13 @@ export default function ContactPage() {
               <span className="h-[2px] w-10 bg-[#FFD600]" />
 
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#17B1E7]">
-                We're Here To Help
+                We &apos;re Here To Help
               </span>
             </div>
 
             {/* Heading */}
             <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
-              Let's Talk
+              Let&apos;s Talk
               <span className="block text-[#17B1E7]">
                 Logistics.
               </span>
@@ -136,7 +133,7 @@ export default function ContactPage() {
             <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
               Have a question, need a freight quote or looking for
               a reliable logistics partner? Get in touch with the
-              PAT Express team. We're ready to help move your
+              PAT Express team. We&apos;re ready to help move your
               business forward.
             </p>
 
@@ -206,7 +203,7 @@ export default function ContactPage() {
             </h2>
 
             <p className="mt-6 max-w-lg text-base leading-8 text-gray-600">
-              Whether you're looking for freight transportation,
+              Whether you&apos;re looking for freight transportation,
               warehousing or specialised logistics support, our
               team is ready to discuss your requirements.
             </p>
@@ -273,7 +270,7 @@ export default function ContactPage() {
                 </h3>
 
                 <p className="mt-2 text-sm leading-6 text-gray-500">
-                  Give our team a call and we'll be happy to
+                  Give our team a call and we&apos;ll be happy to
                   discuss your enquiry.
                 </p>
 
@@ -509,12 +506,12 @@ export default function ContactPage() {
                 <span className="h-[2px] w-10 bg-[#FFD600]" />
 
                 <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#17B1E7]">
-                  When We're Available
+                  When We&apos;re Available
                 </span>
               </div>
 
               <h2 className="text-3xl font-extrabold leading-tight text-[#05070C] sm:text-4xl md:text-5xl">
-                We're here
+                We&apos;re here
                 <span className="block text-[#17B1E7]">
                   when you need us.
                 </span>
@@ -735,11 +732,11 @@ export default function ContactPage() {
           <div className="max-w-2xl">
 
             <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#05070C]/65">
-              Let's Move Forward
+              Let&apos;s Move Forward
             </span>
 
             <h2 className="mt-4 text-3xl font-extrabold leading-tight text-[#05070C] sm:text-4xl md:text-5xl">
-              Let's get your freight moving.
+              Let&apos;s get your freight moving.
             </h2>
 
             <p className="mt-5 max-w-xl text-base leading-8 text-[#05070C]/75">

@@ -96,7 +96,7 @@ export default function Header() {
             {/* SERVICES DROPDOWN */}
             <div className="group relative">
               <Link
-                href="/services"
+                href="#"
                 className="flex items-center gap-1.5 font-medium transition hover:text-white/70"
               >
                 Services
@@ -186,7 +186,7 @@ export default function Header() {
               <div className="border-b border-gray-100">
                 <div className="flex items-center justify-between py-3">
                   <Link
-                    href="/services"
+                    href="#"
                     onClick={closeMobileMenu}
                     className="font-medium"
                   >
