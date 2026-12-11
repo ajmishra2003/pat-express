@@ -310,7 +310,7 @@ export default function ThirdPartyLogisticsPage() {
               alt="Modern warehouse storage and third-party logistics operations"
               className="relative z-10 h-[360px] w-full object-cover object-center sm:h-[480px]"
             />
-            <div className="absolute -bottom-5 -right-5 z-20 h-28 w-28 bg-[#17B1E7]" />
+            <div className="absolute -bottom-5 -right-5 z-00 h-28 w-28 bg-[#17B1E7]" />
             <div className="absolute bottom-0 left-0 z-20 max-w-[260px] bg-white p-6 shadow-xl sm:-left-8">
               <p className="text-3xl font-bold text-[#17B1E7]">3PL</p>
               <p className="mt-2 text-sm leading-6 text-gray-600">

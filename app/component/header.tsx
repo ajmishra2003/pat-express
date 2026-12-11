@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Menu, X, ChevronDown, Phone, Mail } from "lucide-react";
+import { ArrowUpRight, Menu, X, ChevronDown, Phone, Mail, } from "lucide-react";
 
 const services = [
   {
@@ -66,7 +66,7 @@ export default function Header() {
             onClick={closeMobileMenu}
           >
             <img
-              src="/images/headerlogo.webp"
+              src="/images/client4.webp"
               alt="PAT Express Logo"
               className="h-15 w-auto"
             />

@@ -5,6 +5,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
+import Testimonial from  "./component/testimonial"
+import Client from "./component/client.tsx"
 import {
   ArrowRight,
   ArrowUpRight,
@@ -25,6 +27,7 @@ import {
   Container,
   MapPin,
 } from "lucide-react";
+
 
 const slides = [
   {
@@ -452,111 +455,7 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* SERVICES INTRO */}
-      <section id="services" className="relative px-5 py-24 sm:px-6 lg:py-32">
-        <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
 
-          <motion.div
-            variants={reveal}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-          >
-            <span className="section-label">
-              <span className="mr-3 h-2 w-2 rounded-full bg-[#17B1E7]" />
-              OUR SERVICES
-            </span>
-
-            <h2 className="mt-6 text-4xl font-black leading-[1.12] tracking-tight sm:text-5xl">
-              Comprehensive
-              <span className="block text-[#17B1E7]">Logistics &</span>
-              Supply Chain
-              <span className="block">Solutions.</span>
-            </h2>
-
-            <p className="mt-7 max-w-lg text-base leading-8 text-black/60">
-              From freight forwarding to warehouse storage and distribution,
-              our services help importers, retailers and growing businesses
-              keep operations moving.
-            </p>
-
-            <Link
-              href="#capabilities"
-              className="group mt-9 inline-flex items-center gap-4 bg-black px-7 py-4 text-sm font-bold text-white transition hover:bg-[#17B1E7] hover:text-black"
-            >
-              Explore Capabilities
-              <ArrowUpRight
-                size={18}
-                className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
-              />
-            </Link>
-          </motion.div>
-
-          <div className="grid grid-cols-2 gap-4">
-            {[
-              {
-                title: "Freight",
-                subtitle: "Forwarding",
-                image:
-                  "https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-88-4.webp",
-              },
-              {
-                title: "Warehouse",
-                subtitle: "Solutions",
-                image:
-                  "https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-16-2.webp",
-              },
-              {
-                title: "Project",
-                subtitle: "Logistics",
-                image:
-                  "https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-92-3.webp",
-              },
-              {
-                title: "Container",
-                subtitle: "Handling",
-                image:
-                  "https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-90-2.webp",
-              },
-            ].map((item, index) => (
-              <motion.div
-                key={item.title}
-                initial={{ opacity: 0, y: 35 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.12, duration: 0.7 }}
-                className={`group relative overflow-hidden ${
-                  index % 2 === 1 ? "mt-8" : ""
-                }`}
-              >
-                <div className="relative h-[190px] overflow-hidden sm:h-[230px]">
-                  <Image
-                    src={item.image}
-                    alt={`${item.title} ${item.subtitle}`}
-                    fill
-                    sizes="(max-width: 640px) 50vw, 25vw"
-                    className="object-cover transition duration-700 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent" />
-
-                  <div className="absolute bottom-5 left-5">
-                    <p className="text-xl font-black text-white">
-                      {item.title}
-                    </p>
-                    <p className="text-sm font-semibold text-[#FFD600]">
-                      {item.subtitle}
-                    </p>
-                  </div>
-
-                  <div className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-[#17B1E7] transition group-hover:rotate-45">
-                    <ArrowUpRight size={19} />
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* ABOUT SECTION */}
       <section id="about" className="overflow-hidden bg-white px-5 py-24 sm:px-6 lg:py-32">
@@ -665,6 +564,10 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
+
+
+
+
 
       {/* WHY CHOOSE PAT */}
       <section id="why-pat" className="relative overflow-hidden bg-black px-5 py-24 text-white sm:px-6 lg:py-32">
@@ -803,7 +706,7 @@ export default function Home() {
                     </p>
 
                     <Link
-                      href="#contact"
+                      href="./"
                       className="mt-6 inline-flex items-center gap-3 text-sm font-extrabold text-[#FFD600]"
                     >
                       Explore Service
@@ -879,8 +782,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* LARGE CTA BANNER */}
+      {/* testimonial */}
+<Testimonial />
 
+{/* client */}
+
+<Client /> 
 
 {/* REDESIGNED CTA SECTION */}
 <section id="work-together" className="relative overflow-hidden bg-white px-5 py-20 sm:px-8 lg:py-28">
