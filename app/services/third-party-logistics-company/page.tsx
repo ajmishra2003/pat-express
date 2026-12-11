@@ -436,7 +436,7 @@ export default function ThirdPartyLogisticsPage() {
                   viewport={{ once: true }}
                   variants={fadeUp}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="border-t border-white/20 pt-7"
+                  className="border-t border-white/0 pt-7"
                 >
                   <div className="flex h-12 w-12 items-center justify-center bg-[#17B1E7]/15 text-[#17B1E7]">
                     <Icon size={24} />
