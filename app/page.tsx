@@ -6,7 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import Testimonial from  "./component/testimonial"
-import Client from "./component/client.tsx"
+import Client from "./component/client"
 import {
   ArrowRight,
   ArrowUpRight,
@@ -806,7 +806,7 @@ export default function Home() {
         <div className="mb-5 flex items-center gap-3">
           <span className="h-[3px] w-10 bg-[#17B1E7]" />
           <span className="text-xs font-black uppercase tracking-[0.2em] text-black">
-            LET'S WORK TOGETHER
+            LET&apos;S WORK TOGETHER
           </span>
         </div>
 
@@ -819,7 +819,7 @@ export default function Home() {
       </div>
 
       <p className="max-w-sm text-sm leading-7 text-black/60 md:pb-2">
-        From freight and warehousing to specialist logistics, let's find the
+        From freight and warehousing to specialist logistics, let &apos;s find the
         right solution for your business.
       </p>
     </motion.div>
