@@ -243,9 +243,9 @@ export default function ContainerUnpackingPage() {
             <div className="relative overflow-hidden">
               
 <img
-  src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1200&q=85"
-  alt="Cargo handling and container logistics"
-  className="h-[430px] w-full object-cover md:h-[540px]"
+  src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1400&q=85"
+  alt="Container unpacking, cargo handling and warehouse logistics"
+  className="h-[430px] w-full object-cover object-center md:h-[540px]"
 />
 
 

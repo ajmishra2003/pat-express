@@ -1,14 +1,8 @@
-
 "use client";
 
 import { useState } from "react";
 import Link from "next/link";
-import {
-  ArrowUpRight,
-  Menu,
-  X,
-  ChevronDown,
-} from "lucide-react";
+import { ArrowUpRight, Menu, X, ChevronDown, Phone, Mail } from "lucide-react";
 
 const services = [
   {
@@ -47,23 +41,24 @@ export default function Header() {
       {/* TOP BAR */}
       <div className="hidden bg-black text-white md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3 text-xs">
-          <p className="text-white/65">
-            Your trusted 3PL logistics partner in Australia.
-          </p>
+          <a href="tel:+1-1300 492 798" className="flex items-center gap-2">
+            <Phone size={14} className="inline" />
+            1300 492 798
+          </a>
 
-          <Link
-            href="/contact"
-            className="font-bold text-[#FFD600]"
+          <a
+            href="mailto: info@patexpress.com.au "
+            className="flex items-center gap-2"
           >
-            Get in touch <ArrowUpRight size={14} className="inline" />
-          </Link>
+            <Mail size={14} className="inline" />
+            <span className="inline">info@patexpress.com.au</span>
+          </a>
         </div>
       </div>
 
       {/* MAIN HEADER */}
       <header className="sticky top-0 z-50 bg-primary">
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-6">
-
           {/* LOGO */}
           <Link
             href="/"
@@ -153,11 +148,7 @@ export default function Header() {
             className="flex items-center justify-center text-black lg:hidden"
             aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
           >
-            {mobileMenuOpen ? (
-              <X size={28} />
-            ) : (
-              <Menu size={28} />
-            )}
+            {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
           </button>
         </div>
 
@@ -165,7 +156,6 @@ export default function Header() {
         {mobileMenuOpen && (
           <div className="border-t border-black/10 bg-white px-5 py-5 text-black shadow-lg lg:hidden">
             <nav className="flex flex-col">
-
               <Link
                 href="/"
                 onClick={closeMobileMenu}

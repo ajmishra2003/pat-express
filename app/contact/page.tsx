@@ -716,58 +716,7 @@ export default function ContactPage() {
       </section>
 
 
-      {/* =====================================
-          FINAL CTA
-      ===================================== */}
-
-      <section className="relative overflow-hidden bg-[#17B1E7] py-20 md:py-24">
-
-        {/* Decorative Circles */}
-        <div className="absolute -right-20 -top-32 h-96 w-96 rounded-full border border-white/20" />
-
-        <div className="absolute -right-10 -top-20 h-72 w-72 rounded-full border border-white/20" />
-
-        <div className="relative mx-auto flex max-w-7xl flex-col items-start justify-between gap-10 px-6 md:flex-row md:items-center md:px-10 lg:px-8">
-
-          <div className="max-w-2xl">
-
-            <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#05070C]/65">
-              Let&apos;s Move Forward
-            </span>
-
-            <h2 className="mt-4 text-3xl font-extrabold leading-tight text-[#05070C] sm:text-4xl md:text-5xl">
-              Let&apos;s get your freight moving.
-            </h2>
-
-            <p className="mt-5 max-w-xl text-base leading-8 text-[#05070C]/75">
-              Talk to our team about your logistics requirements
-              and discover how PAT Express can support your business.
-            </p>
-
-          </div>
-
-          <div className="flex shrink-0 flex-wrap gap-4">
-
-            <a
-              href="tel:1300492798"
-              className="inline-flex items-center gap-3 bg-[#05070C] px-8 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#05070C]"
-            >
-              <Phone size={18} />
-              Call Us
-            </a>
-
-            <Link
-              href="/"
-              className="inline-flex items-center gap-3 border-2 border-[#05070C]/40 px-8 py-4 text-sm font-bold text-[#05070C] transition hover:border-white hover:bg-white"
-            >
-              Explore PAT Express
-              <ArrowRight size={18} />
-            </Link>
-
-          </div>
-
-        </div>
-      </section>
+      
 
     </main>
   );

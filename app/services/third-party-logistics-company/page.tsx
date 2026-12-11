@@ -169,93 +169,82 @@ export default function ThirdPartyLogisticsPage() {
   return (
     <main className="overflow-hidden bg-white text-[#111827]">
       {/* HERO SECTION */}
-     {/* HERO SECTION */}
-<section className="relative flex min-h-[570px] items-center overflow-hidden bg-[#05070C]">
+      {/* HERO SECTION */}
+      <section className="relative flex min-h-[570px] items-center overflow-hidden bg-[#05070C]">
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage:
+              "url('https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-7.webp')",
+          }}
+        />
 
-  {/* Background Image */}
-  <div
-    className="absolute inset-0 bg-cover bg-center"
-    style={{
-      backgroundImage:
-        "url('https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-7.webp')",
-    }}
-  />
+        {/* Dark Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#05070C] via-[#05070C]/90 to-[#05070C]/40" />
 
-  {/* Dark Overlay */}
-  <div className="absolute inset-0 bg-gradient-to-r from-[#05070C] via-[#05070C]/90 to-[#05070C]/40" />
+        {/* Blue Decorative Shape */}
+        <div className="absolute -right-24 top-0 h-full w-[35%] skew-x-[-15deg] border-l border-[#17B1E7]/20 bg-[#17B1E7]/[0.05]" />
 
-  {/* Blue Decorative Shape */}
-  <div className="absolute -right-24 top-0 h-full w-[35%] skew-x-[-15deg] border-l border-[#17B1E7]/20 bg-[#17B1E7]/[0.05]" />
+        {/* Bottom Yellow Accent */}
+        <div className="absolute bottom-0 left-0 h-2 w-40 bg-[#FFD600]" />
 
-  {/* Bottom Yellow Accent */}
-  <div className="absolute bottom-0 left-0 h-2 w-40 bg-[#FFD600]" />
+        {/* Hero Content */}
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-28 md:px-10 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7 }}
+            className="max-w-3xl"
+          >
+            {/* Breadcrumb */}
+            <div className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-white/65">
+              <Link href="/" className="transition hover:text-[#17B1E7]">
+                Home
+              </Link>
 
-  {/* Hero Content */}
-  <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-28 md:px-10 lg:px-8">
+              <span className="text-[#FFD600]">/</span>
 
-    <motion.div
-      initial={{ opacity: 0, y: 30 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.7 }}
-      className="max-w-3xl"
-    >
+              <span className="text-[#17B1E7]">Third-Party Logistics</span>
+            </div>
 
-      {/* Breadcrumb */}
-      <div className="mb-7 flex flex-wrap items-center gap-3 text-sm font-semibold text-white/65">
-        <Link href="/" className="transition hover:text-[#17B1E7]">
-          Home
-        </Link>
+            {/* Heading */}
+            <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
+              Simplify your
+              <span className="block text-[#17B1E7]">supply chain.</span>
+            </h1>
 
-        <span className="text-[#FFD600]">/</span>
+            {/* Description */}
+            <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
+              Take control of your logistics with flexible 3PL solutions. From
+              warehousing and inventory management to order fulfilment and
+              distribution, PAT Express helps keep your business moving.
+            </p>
 
-        <span className="text-[#17B1E7]">
-          Third-Party Logistics
-        </span>
-      </div>
+            {/* Buttons */}
+            <div className="mt-10 flex flex-wrap items-center gap-4">
+              <Link
+                href="/contact"
+                className="group inline-flex items-center gap-3 bg-[#FFD600] px-8 py-4 font-bold text-black transition hover:bg-[#17B1E7]"
+              >
+                Discuss Your Requirements
+                <ArrowUpRight
+                  size={19}
+                  className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
+                />
+              </Link>
 
-      {/* Heading */}
-      <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
-        Simplify your
-        <span className="block text-[#17B1E7]">
-          supply chain.
-        </span>
-      </h1>
-
-      {/* Description */}
-      <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
-        Take control of your logistics with flexible 3PL solutions. From
-        warehousing and inventory management to order fulfilment and
-        distribution, PAT Express helps keep your business moving.
-      </p>
-
-      {/* Buttons */}
-      <div className="mt-10 flex flex-wrap items-center gap-4">
-
-        <Link
-          href="/contact"
-          className="group inline-flex items-center gap-3 bg-[#FFD600] px-8 py-4 font-bold text-black transition hover:bg-[#17B1E7]"
-        >
-          Discuss Your Requirements
-
-          <ArrowUpRight
-            size={19}
-            className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
-          />
-        </Link>
-
-        <a
-          href="tel:1300492798"
-          className="inline-flex items-center gap-3 border border-white/40 px-8 py-4 font-semibold text-white transition hover:border-[#17B1E7] hover:bg-[#17B1E7]"
-        >
-          <Phone size={18} />
-          1300 492 798
-        </a>
-
-      </div>
-    </motion.div>
-  </div>
-
-</section>
+              <a
+                href="tel:1300492798"
+                className="inline-flex items-center gap-3 border border-white/40 px-8 py-4 font-semibold text-white transition hover:border-[#17B1E7] hover:bg-[#17B1E7]"
+              >
+                <Phone size={18} />
+                1300 492 798
+              </a>
+            </div>
+          </motion.div>
+        </div>
+      </section>
       {/* INTRODUCTION */}
       <section className="px-6 py-24 lg:px-10 lg:py-32">
         <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
@@ -317,9 +306,9 @@ export default function ThirdPartyLogisticsPage() {
           >
             <div className="absolute -left-5 -top-5 h-28 w-28 border-l-4 border-t-4 border-[#FFD600]" />
             <img
-              src="https://patexpress.com.au/wp-content/uploads/2026/01/Rectangle-36-7.webp"
-              alt="Warehouse storage and logistics handling"
-              className="relative z-10 h-[360px] w-full object-cover sm:h-[480px]"
+              src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1400&q=85"
+              alt="Modern warehouse storage and third-party logistics operations"
+              className="relative z-10 h-[360px] w-full object-cover object-center sm:h-[480px]"
             />
             <div className="absolute -bottom-5 -right-5 z-20 h-28 w-28 bg-[#17B1E7]" />
             <div className="absolute bottom-0 left-0 z-20 max-w-[260px] bg-white p-6 shadow-xl sm:-left-8">
